@@ -1,0 +1,1 @@
+Remote repository updated to https://github.com/sujoncep/DjangoEcom.git
